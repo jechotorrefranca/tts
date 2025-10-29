@@ -5,7 +5,7 @@ from dotenv import load_dotenv
 load_dotenv() 
 API_KEY = os.getenv("MY_API_KEY")
 
-client = Groq(api_key="")
+client = Groq(api_key=API_KEY)
 
 
 speech_file_path = "speech.wav" 
